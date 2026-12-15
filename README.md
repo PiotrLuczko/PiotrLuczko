@@ -28,8 +28,8 @@ a lightweight C++/Qt desktop client for Onet Czat, so people could chat without 
 - [Quizowagra](https://github.com/PiotrLuczko/quizowagra): guess the answer letter by letter before time runs out ([play it](https://quizowagra.com))
 - [Lochy i Kości](https://github.com/PiotrLuczko/lochy-i-kosci) (Dungeons & Dice): a print-and-play pen-and-paper dungeon crawler, in Polish and English
 - [Labirynt](https://github.com/PiotrLuczko/labyrinth): a generator of printable maze notebooks, one seed per book
-- about 25 games for an offline tablet: chess and draughts engines with AI, Texas Hold'em against bots,
-  Sokoban with generated levels, pinball with its own physics
+- [Gry bez sieci](https://github.com/PiotrLuczko/gry-bez-sieci): 26 games for an offline tablet: chess and draughts
+  engines with AI, Texas Hold'em against bots, Sokoban with generated levels, pinball with its own physics
 
 **Making devices work for me rather than for their makers**
 
