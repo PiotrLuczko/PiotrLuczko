@@ -1,5 +1,7 @@
 ### Hi, I'm Piotr 👋
 
+[<img src="https://simpleircclient.com/assets/logo.svg" alt="Simple IRC Client logo" width="180" align="right">](https://simpleircclient.com)
+
 Backend developer from Warsaw. I've been building software for the web professionally since 2011,
 and since 2015 at [Artificial Labs](https://artificial.io) ([@artificialio](https://github.com/artificialio)),
 a London insurtech building software for commercial insurers and brokers.
